@@ -1,0 +1,227 @@
+<head>
+    
+    <title>Document</title> 
+    <style>
+        .nav link{
+            margin: 100px;  /* Anot working */
+        }
+    </style>
+</head>
+<body>
+    <div id ="navbar" style="display: flex;justify-content: space-between;margin: 10px; border: 1px solid black;padding: 10px;">
+        <div>
+            <span>Logo</span>
+            <span>
+                <input type="text" placeholder="search bar" style="text-align: center;margin-left: 20px;">
+            </span>
+        </div>
+        <div>
+            <span class="nav-link">
+                <a href="index.html">About us</a>
+            </span>
+            <span class="nav-link">
+                <a href="index.html">Contact</a>
+            </span>
+            <span class="nav-link">
+                <a href="index.html">Signup</a>
+            </span>
+            <span class="nav-link">
+                <a href="index.html">Login</a>
+            </span>
+
+
+        </div>
+
+    </div>
+
+    <div style="display: flex;justify-content: space-between;margin: 10px;padding: 10px;">
+       
+       
+ 
+        <div style="width: 250px;height: 550px;border: 1px solid black;border-radius: 10px;">
+
+           <h4><center>
+                <span>totalitems</span>
+                <span id="totalitems">5</span>
+           </center></h4> 
+
+        </div>
+    
+
+
+
+
+        <div style="width: 950px;height: 550px;border: 1px solid black;border-radius: 10px; display:grid; grid-template-columns:auto auto auto; ">  
+           
+            <div id="box1" style="border: 1px solid black;border-radius: 10px;margin: 10px; float: left;">
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <img src="https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_400x400.png" style="width: auto;height: 100px;">
+                </div>
+               
+                <div    style="display: flex;justify-content: space-between;margin: 10px;">
+                    <span id="item1">item1</span>
+                    <span id="price1">100</span>
+
+                </div>
+
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <button id="b1" onclick="addToCart(1)" style="margin: 10px;">add to cart</button>
+                
+                </div>
+                
+
+            </div>
+
+           
+            
+
+            <div id="box2" style="border: 1px solid black;border-radius: 10px;margin: 10px; float: left;">
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <img src="https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_400x400.png" style="width: auto;height: 100px;">
+                </div>
+               
+                <div  style="display: flex;justify-content: space-between;margin: 10px;">
+                    <span id="item2">item2</span>
+                    <span id="price2">200</span>
+
+                </div>
+
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <button id="b2" onclick="addToCart(2)" style="margin: 10px;">add to cart</button>
+                
+                </div>
+                
+
+            </div>
+
+            <div id="box3" style="border: 1px solid black;border-radius: 10px;margin: 10px; float: left;">
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <img src="https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_400x400.png" style="width: auto;height: 100px;">
+                </div>
+               
+                <div  style="display: flex;justify-content: space-between;margin: 10px;">
+                    <span id="item3">item3</span>
+                    <span id="price3">300</span>
+
+                </div>
+
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <button id="b3" onclick="addToCart(3)" style="margin: 10px;">add to cart</button>
+                
+                </div>
+                
+
+            </div>
+
+            <div id="box4" style="border: 1px solid black;border-radius: 10px;margin: 10px; float: left;">
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <img src="https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_400x400.png" style="width: auto;height: 100px;">
+                </div>
+               
+                <div  style="display: flex;justify-content: space-between;margin: 10px;">
+                    <span id="item4">item4</span>
+                    <span id="price4">400</span>
+
+                </div>
+
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <button id="b4" onclick="addToCart(4)" style="margin: 10px;">add to cart</button>
+                
+                </div>
+                
+
+            </div>
+
+
+            <div id="box5" style="border: 1px solid black;border-radius: 10px;margin: 10px; float: left;">
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <img src="https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_400x400.png" style="width: auto;height: 100px;">
+                </div>
+               
+                <div  style="display: flex;justify-content: space-between;margin: 10px;">
+                    <span id="item5">item5</span>
+                    <span id="price5">500</span>
+
+                </div>
+
+                <div style="display: flex;justify-content: center;margin: 10px;">
+                    <button id="b5" onclick="addToCart(5)" style="margin: 10px;">add to cart</button>
+                
+                </div>
+                
+
+            </div>
+
+
+           
+           
+
+        </div>
+
+
+
+
+        <div style="width: 250px;height: 550px;border: 1px solid black;border-radius: 10px;">
+            <div style="display: flex;justify-content: space-around;margin-bottom: 100px;">
+                <span id="addeditemslabel">added items:</span>
+                <span id="addeditems">0</span>
+            </div>
+
+            <div id="listofaddeditems">
+                <center>
+                    <b>list of added items</b>
+                </center>
+            </div>
+
+             <div style="display: flex;justify-content: space-around;margin-top: 50px;">
+                <span id="totalpricelabel">total price:</span>
+                <span id="totalprice">0</span>
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+    <script >
+        
+ function addToCart(x)
+        {
+            var totalitems =document.getElementById("totalitems").innerText;
+            totalitems = parseInt(totalitems) - 1;
+            document.getElementById("totalitems").innerText = totalitems;
+
+
+            var addeditems=document.getElementById("addeditems").innerText;
+            addeditems=parseInt(addeditems)+1;
+            document.getElementById("addeditems").innerText=addeditems;
+
+
+            //total price
+
+            let name=document.getElementById('item'+x).innerText;
+            let price=document.getElementById('price'+x).innerText;
+            let totalprice=document.getElementById('totalprice').innerText;
+            totalprice=parseInt(totalprice)+parseInt(price);
+            document.getElementById('totalprice').innerText=totalprice;
+
+            //list of added items
+
+
+
+
+
+
+
+
+        }
+
+
+
+    </script>
+       
+   
+
+
+</body>
